@@ -63,4 +63,5 @@ With a free Apple ID the app stops opening after **7 days**; plug in the phone a
 
 ## License
 
-[MIT](LICENSE). Marquee is an independent project, not affiliated with Jellyfin.
+[MITNA-1.0](LICENSE) (MIT + No Anthropic): MIT terms for everyone except Anthropic, PBC and the other parties excluded in Section 2.
+Marquee is an independent project, not affiliated with Jellyfin.
