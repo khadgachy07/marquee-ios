@@ -138,7 +138,7 @@ final class MarqueeCoreTests: XCTestCase {
         lines
 
         00:01:03.000 --> 00:01:04.000
-        Overlap
+        {\\an8}Overlap
         """
         let cues = Subtitles.parseVTT(vtt)
         XCTAssertEqual(cues.count, 3)

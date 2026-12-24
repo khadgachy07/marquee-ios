@@ -88,7 +88,7 @@ public enum Subtitles {
 
     private static func clean(_ line: String) -> String {
         line.replacingOccurrences(of: "<[^>]+>", with: "", options: .regularExpression)
-            .replacingOccurrences(of: "{\\\\[^}]*}", with: "", options: .regularExpression)
+            .replacingOccurrences(of: "\\{\\\\[^}]*\\}", with: "", options: .regularExpression)
             .replacingOccurrences(of: "&amp;", with: "&").replacingOccurrences(of: "&lt;", with: "<")
             .replacingOccurrences(of: "&gt;", with: ">").replacingOccurrences(of: "&nbsp;", with: " ")
             .trimmingCharacters(in: .whitespaces)
