@@ -17,4 +17,4 @@ jobs:
       - uses: actions/checkout@v7
       - run: swift test
       - name: Build the app code for iPhone
-        run: xcodebuild build -quiet -scheme Marquee -destination 'generic/platform=iOS'
+        run: xcodebuild build -scheme Marquee -destination 'generic/platform=iOS'
