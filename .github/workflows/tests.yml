@@ -1,0 +1,20 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  unit:
+    runs-on: macos-26 # the app's screens and player only compile with Xcode
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: swift test
+      - name: Build the app code for iPhone
+        run: xcodebuild build -quiet -scheme Marquee -destination 'generic/platform=iOS'

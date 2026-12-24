@@ -33,6 +33,8 @@ The app remembers the address; sign out to change it. Requires Jellyfin 10.9 or 
 - `Sources/Marquee`: the SwiftUI app and player (iOS only).
 - `xtool.yml` (bundle ID, icon) and `Info.plist` (background audio, HTTP allowed, local network access).
 
+GitHub runs `swift test` and compiles the app for iPhone on every push to `main` and every pull request.
+
 ## Build on a Mac (free Apple ID is enough)
 
 1. Install **Xcode** from the App Store and open it once.
